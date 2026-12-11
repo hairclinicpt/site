@@ -514,19 +514,18 @@ footer .chamada{font-size:16px;color:#574E48}
 </footer>
 
 
-<!-- Pop-up do formulário GHL -->
+<!-- Pop-up do formulário (sistema O Protocolo) -->
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitulo">
   <div class="veu" data-fechar></div>
   <div class="caixa">
     <button class="fechar" data-fechar aria-label="Fechar"></button>
     <div class="etiqueta">Hair Clinic</div>
     <h3 id="mTitulo">Marque o seu diagnóstico capilar</h3>
-    <iframe id="formFrame" data-form-id="k0Y93c8IJVm1H4n6gBbN" title="Pedido de diagnóstico capilar" data-src="https://api.leadconnectorhq.com/widget/form/k0Y93c8IJVm1H4n6gBbN" scrolling="no"></iframe>
+    <script src="https://sistema.oprotocolooficial.com/api/entradas/embed" data-formulario="hair-clinic-diagnostico" async></script>
     <p class="nota">Ao enviar, aceita que a Hair Clinic a contacte por telefone ou WhatsApp sobre esta marcação. Pode ler a nossa <a href="/privacidade" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>.</p>
   </div>
 </div>
 
-<script src="https://link.msgsndr.com/js/form_embed.js" async></script>
 <script>
 (function(){
   var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
@@ -582,7 +581,6 @@ footer .chamada{font-size:16px;color:#574E48}
   function abrir(e){
     if(e)e.preventDefault();
     ultimo=document.activeElement;
-    if(!frame.getAttribute('src'))frame.setAttribute('src',urlForm());
     modal.classList.add('aberto');
     document.documentElement.style.overflow='hidden';
     requestAnimationFrame(function(){requestAnimationFrame(function(){modal.classList.add('visivel')})});
@@ -597,7 +595,7 @@ footer .chamada{font-size:16px;color:#574E48}
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('aberto'))fechar()});
   /* Abre sozinho com #marcar-diagnostico no endereço */
   if(window.location.hash==='#form')abrir();
-  /* O iframe do GHL ajusta a altura via form_embed.js */
+  /* O formulário do sistema ajusta a altura, passa as UTMs e abre o obrigado sozinho */
 })();
 </script>
 <script src="/diagnostico/consent.js" defer></script>

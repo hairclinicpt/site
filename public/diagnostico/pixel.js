@@ -66,3 +66,6 @@ if(eLp){
 iniciar();
 d.addEventListener('hc-consent',function(e){if(e.detail==='aceitar'){if(fb)w.fbq('consent','grant');else iniciarMeta()}else if(e.detail==='recusar'&&fb)w.fbq('consent','revoke')});
 })();
+/* Formulário do sistema O Protocolo (11/12/2026): o formulário já conta o Lead no pixel com o mesmo id da Conversions API.
+   Marca a sessão para o /diagnostico/obrigado não contar um 2.º Lead. */
+window.addEventListener('message',function(e){if(e.origin==='https://sistema.oprotocolooficial.com'&&e.data&&e.data.origem==='sistema-clinicas'&&(e.data.tipo==='enviado'||e.data.tipo==='obrigado')){try{sessionStorage.setItem('hc_lead_ok','1')}catch(x){}}});
