@@ -1,7 +1,7 @@
 import { faqItems } from "../lib/faq";
 
 const SITE_URL = "https://www.hairclinicspa.pt";
-const WHATSAPP_URL = "https://wa.link/86w4c5";
+const WHATSAPP_URL = "https://wa.me/351910520813?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20queria%20agendar%20o%20diagn%C3%B3stico%20capilar";
 const PRICELIST_URL = "https://hairclinic-pt.my.canva.site/";
 
 const localBusiness = {
