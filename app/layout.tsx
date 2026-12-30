@@ -148,6 +148,7 @@ export default function RootLayout({
           Saltar para o conteúdo
         </a>
         {children}
+        <Script src="/diagnostico/origem.js" strategy="afterInteractive" />
         <Script src="/diagnostico/consent.js" strategy="afterInteractive" />
         <Script src="/diagnostico/pixel.js" strategy="afterInteractive" />
       </body>
